@@ -1,0 +1,6 @@
+CustomerID|FirstName|LastName|Email|Country
+101|Alice|Johnson|alice.johnson@example.com|USA
+102|Ravi|Kumar|ravi.kumar@example.com|India
+103|Maria|Gonzalez|maria.gonzalez@example.com|Spain
+104|Chen|Wei|chen.wei@example.com|China
+105|Fatima|Ali|fatima.ali@example.com|UAE
